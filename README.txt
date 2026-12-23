@@ -1,4 +1,4 @@
-PUN OF THE DAY — 750 CLASSROOM FLIP CARDS
+PUN OF THE DAY — 550 PUNS AND 60 JOKES
 
 Open https://ntph03.github.io/pun-of-the-day/ or open index.html in a browser.
 
@@ -12,3 +12,5 @@ All illustrations and content are embedded. No sign-in or tracking in the card a
 Illustrations: OpenMoji, https://openmoji.org, CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0/
 Original colour SVG artwork embedded without visual changes.
+
+For the separate joke deck, open https://ntph03.github.io/pun-of-the-day/#jokes
