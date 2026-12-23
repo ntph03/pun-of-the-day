@@ -2,7 +2,7 @@
 
 [Open the classroom flip cards](https://ntph03.github.io/pun-of-the-day/)
 
-[Open the 60 joke cards](https://ntph03.github.io/pun-of-the-day/#jokes)
+[Open the 200 joke cards](https://ntph03.github.io/pun-of-the-day/#jokes)
 
 550 illustrated pun and wordplay cards for Years 1–5. Tap a card to see a short explanation, a familiar situation and an example of what to say.
 
