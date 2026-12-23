@@ -1,4 +1,4 @@
-PUN OF THE DAY — 550 PUNS AND 60 JOKES
+PUN OF THE DAY — 550 PUNS AND 200 JOKES
 
 Open https://ntph03.github.io/pun-of-the-day/ or open index.html in a browser.
 
